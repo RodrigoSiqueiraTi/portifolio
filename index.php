@@ -129,7 +129,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Rodrigo Siqueira na RSiqueira Tech, unindo Analise de Dados e Consultoria Especializada em TI para ganhos de performance e governanca.">
+    <meta name="description" content="Portfolio de Rodrigo Siqueira, Data Analyst com mais de 10 anos em TI, atuacao em BI, Governanca de TI, Power BI, Python, SQL e automacao de processos.">
     <title>Rodrigo Siqueira | RSiqueira Tech</title>
     <link rel="stylesheet" href="assets/css/styles.css">
     <script src="assets/js/app.js" defer></script>
@@ -146,7 +146,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 <a href="#sobre">Sobre</a>
                 <a href="#experiencias">Experiencias</a>
                 <a href="#habilidades">Habilidades</a>
-                <a href="#consultoria-ti">Consultoria TI</a>
+                <a href="#consultoria-ti">Atuacao</a>
                 <a href="#projetos">Projetos</a>
                 <a href="#contato">Contato</a>
             </nav>
@@ -157,11 +157,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         <section class="cover" id="capa">
             <div class="container cover-content">
                 <p class="cover-tagline">RSiqueira Tech</p>
-                <h1 class="cover-title">Consultoria de <span class="text-gold">Tecnologia</span> especializada em <span class="text-gold">dados</span></h1>
+                <h1 class="cover-title">Data Analyst com foco em <span class="text-gold">BI</span>, <span class="text-gold">Governanca de TI</span> e automacao</h1>
                 
                 <p class="cover-lead">
-                    Unimos inteligencia de dados, arquitetura de solucao e estrategia de tecnologia para gerar
-                    eficiencia operacional, previsibilidade e crescimento sustentavel.
+                    Mais de 10 anos em Tecnologia da Informacao, unindo visao de negocio, analise de dados e
+                    melhoria continua para transformar operacoes em resultados mensuraveis.
                 </p>
                 <a class="cover-scroll" href="#inicio" aria-label="Descer para o inicio do site">
                     <span>Explorar portfolio</span>
@@ -173,11 +173,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         <section class="hero" id="inicio">
             <div class="container hero-grid">
                 <div class="hero-copy" data-reveal>
-                    <p class="tagline">Analise de Dados + Consultoria Especializada em TI</p>
-                    <h1>Transformando <span class="text-gold">insights</span> em <span class="text-rose">resultados</span> com tecnologia aplicada.</h1>
+                    <p class="tagline">Data Analyst | IT Governance and Management | Business Intelligence</p>
+                    <h1>Transformando <span class="text-gold">dados</span> em <span class="text-rose">decisao estrategica</span>.</h1>
                     <p class="lead">
-                        Atuacao em BI, engenharia de dados e consultoria de TI para apoiar lideranca,
-                        otimizar operacoes e estruturar decisoes com confianca.
+                        Atualmente atuando na Impar com o cliente Grupo MAG, com entregas em Power BI,
+                        SQL, Power Automate e sustentacao de processos de dados end-to-end.
                     </p>
                     <div class="hero-actions">
                         <a class="btn btn-primary" href="#projetos">Ver projetos</a>
@@ -185,23 +185,23 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                     </div>
                 </div>
                 <aside class="hero-card" data-reveal>
-                    <h2>Resumo de resultados em Dados e TI</h2>
+                    <h2>Resumo profissional</h2>
                     <div class="kpis">
                         <article>
-                            <strong>80+</strong>
-                            <span>dashboards entregues</span>
+                            <strong>10+</strong>
+                            <span>anos em TI</span>
                         </article>
                         <article>
-                            <strong>250+</strong>
-                            <span>KPIs modelados</span>
+                            <strong>1+</strong>
+                            <span>ano como Data Analyst</span>
                         </article>
                         <article>
-                            <strong>-32%</strong>
-                            <span>tempo medio de analise</span>
+                            <strong>3</strong>
+                            <span>certificacoes (CPA-10, Scrum, ITIL)</span>
                         </article>
                         <article>
-                            <strong>99.5%</strong>
-                            <span>confiabilidade de pipelines</span>
+                            <strong>3</strong>
+                            <span>idiomas (PT, EN, ES)</span>
                         </article>
                     </div>
                 </aside>
@@ -212,46 +212,47 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             <div class="container section-grid">
                 <div data-reveal>
                     <p class="eyebrow">Sobre</p>
-                    <h2>Dados contam historias. <span class="text-rose">Eu transformo em direcao.</span></h2>
+                    <h2>Dados contam historias. <span class="text-rose">Eu transformo em acao.</span></h2>
                     <p>
-                        Sou Rodrigo Siqueira, profissional da RSiqueira Tech, com atuacao em Analise de Dados e
-                        Consultoria Especializada em TI para transformar dados e infraestrutura em resultado.
+                        Sou Rodrigo Siqueira, profissional com mais de 10 anos de experiencia em Tecnologia da
+                        Informacao, com trajetoria em Governanca de TI, sistemas, processos e inovacao.
                     </p>
                     <p>
-                        Minha abordagem combina negocio + dados + arquitetura de tecnologia para entregar respostas
-                        claras, acionaveis e sustentaveis.
+                        Hoje estou em transicao consolidada para Analise de Dados, unindo perfil analitico,
+                        comunicacao com negocio e conhecimento tecnico em Power BI, Python e SQL para gerar
+                        insights estrategicos.
                     </p>
                     <div class="about-kpis">
                         <article>
-                            <strong>+12</strong>
+                            <strong>+10</strong>
                             <span>anos em dados e TI</span>
                         </article>
                         <article>
-                            <strong>+40</strong>
-                            <span>empresas atendidas</span>
+                            <strong>4</strong>
+                            <span>empresas na trajetoria recente</span>
                         </article>
                         <article>
-                            <strong>+300</strong>
-                            <span>automacoes implantadas</span>
+                            <strong>2</strong>
+                            <span>anos de lideranca tecnica em TI</span>
                         </article>
                         <article>
-                            <strong>+95%</strong>
-                            <span>satisfacao em projetos</span>
+                            <strong>1</strong>
+                            <span>MBA em Governanca de TI</span>
                         </article>
                     </div>
                 </div>
                 <div class="info-cards" data-reveal>
                     <article>
-                        <h3>BI e Visualizacao</h3>
-                        <p>Paineis executivos com narrativa orientada a decisao.</p>
+                        <h3>BI e Analytics</h3>
+                        <p>Dashboards, modelagem Fato x Dimensao e indicadores de negocio em Power BI.</p>
                     </article>
                     <article>
-                        <h3>Arquitetura e Integracao TI</h3>
-                        <p>Integracoes e desenho tecnico para reduzir retrabalho e aumentar escala.</p>
+                        <h3>Governanca de TI</h3>
+                        <p>Atuacao em ITSM, processos, KPIs, auditoria e melhoria continua em ambientes corporativos.</p>
                     </article>
                     <article>
-                        <h3>Consultoria Estrategica de TI</h3>
-                        <p>Roadmaps tecnicos alinhados ao negocio e governanca operacional.</p>
+                        <h3>Automacao de Processos</h3>
+                        <p>Implementacao de fluxos com Power Automate, Power Apps e integracoes com SharePoint e SQL.</p>
                     </article>
                 </div>
             </div>
@@ -263,29 +264,34 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 <h2>Trajetoria profissional orientada a performance</h2>
                 <div class="timeline">
                     <article>
-                        <span>2023 - Atual</span>
-                        <h3>Senior Data Analyst</h3>
-                        <p>Estruturacao de arquitetura de dashboards corporativos e governanca de metricas.</p>
+                        <span>fev/2025 - atual</span>
+                        <h3>Impar - Analista de Dados</h3>
+                        <p>Atuacao no cliente Grupo MAG com Power BI, ETL, SQL Server, SharePoint e Power Automate.</p>
                     </article>
                     <article>
-                        <span>2020 - 2023</span>
-                        <h3>BI Analyst</h3>
-                        <p>Desenvolvimento de paineis interativos e automatizacao de relatorios operacionais.</p>
+                        <span>dez/2023 - jan/2025</span>
+                        <h3>Ativa Investimentos - Analista de Governanca de TI</h3>
+                        <p>Gestao de ITSM (GLPI), controle de acessos, auditoria de processos e gestao de indicadores.</p>
                     </article>
                     <article>
-                        <span>2017 - 2020</span>
-                        <h3>Data Specialist</h3>
-                        <p>Modelagem de dados, analise exploratoria e implantacao de rotinas SQL para negocio.</p>
+                        <span>abr/2022 - dez/2023</span>
+                        <h3>Grupo MAG - Analista de Sistemas e Governanca de TI</h3>
+                        <p>Melhorias em Governanca com Power Platform, SharePoint, dashboards e processos de contratos.</p>
+                    </article>
+                    <article>
+                        <span>jul/2014 - abr/2022</span>
+                        <h3>Sicoob Coopvale - TI (Estagiario, Assistente e Analista)</h3>
+                        <p>Lideranca tecnica em projetos de GLPI, Office 365, redes, suporte e desenvolvimento web.</p>
                     </article>
                 </div>
                 <div class="experience-highlights">
                     <article>
-                        <h3>Governanca de indicadores</h3>
-                        <p>Padronizacao de metricas para diretoria e operacao com visao unica de performance.</p>
+                        <h3>Foco em qualidade de dados</h3>
+                        <p>Padronizacao, saneamento e estabilidade de dados para indicadores confiaveis.</p>
                     </article>
                     <article>
-                        <h3>Escala com qualidade</h3>
-                        <p>Evolucao de solucoes analiticas sem perda de confiabilidade nem aumento de retrabalho.</p>
+                        <h3>Conexao negocio + tecnologia</h3>
+                        <p>Comunicacao clara entre times tecnicos e areas de negocio para acelerar entregas.</p>
                     </article>
                 </div>
             </div>
@@ -298,19 +304,26 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                     <h2>Ferramentas e competencias tecnicas</h2>
                     <div class="skill-cloud">
                         <span>Power BI</span>
+                        <span>Power Query (M)</span>
+                        <span>DAX</span>
                         <span>SQL</span>
+                        <span>SQL Server</span>
+                        <span>MySQL</span>
+                        <span>PostgreSQL</span>
                         <span>Python</span>
+                        <span>Power Automate</span>
+                        <span>Power Apps</span>
+                        <span>SharePoint</span>
+                        <span>GLPI</span>
+                        <span>ServiceNow</span>
+                        <span>ITSM</span>
+                        <span>Microsoft 365</span>
                         <span>Excel Avancado</span>
                         <span>ETL</span>
                         <span>Data Modeling</span>
-                        <span>DAX</span>
-                        <span>Power Query</span>
-                        <span>Storytelling com Dados</span>
-                        <span>Forecasting</span>
-                        <span>Arquitetura de Solucoes</span>
-                        <span>Integracao de Sistemas</span>
+                        <span>KPIs e metricas</span>
                         <span>Governanca de TI</span>
-                        <span>Observabilidade</span>
+                        <span>Scrum</span>
                     </div>
                 </div>
                 <div class="results" data-reveal>
@@ -320,11 +333,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                     </article>
                     <article>
                         <h3>Governanca e qualidade</h3>
-                        <p>Definicao de metricas, padroes e consistencia de fonte a dashboard.</p>
+                        <p>Definicao de metricas, processos e controles com foco em confiabilidade da informacao.</p>
                     </article>
                     <article>
                         <h3>Comunicacao executiva</h3>
-                        <p>Analises com linguagem objetiva para decisores tecnicos e nao tecnicos.</p>
+                        <p>Traducao de temas tecnicos para decisores, com clareza e direcionamento pratico.</p>
                     </article>
                 </div>
             </div>
@@ -336,11 +349,11 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                     </article>
                     <article>
                         <span>SQL e Modelagem</span>
-                        <div><i style="width: 92%"></i></div>
+                        <div><i style="width: 90%"></i></div>
                     </article>
                     <article>
                         <span>Consultoria TI</span>
-                        <div><i style="width: 89%"></i></div>
+                        <div><i style="width: 88%"></i></div>
                     </article>
                     <article>
                         <span>Automacao de Processos</span>
@@ -352,31 +365,31 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
         <section id="consultoria-ti" class="section alt">
             <div class="container" data-reveal>
-                <p class="eyebrow">Consultoria TI</p>
-                <h2>Consultoria especializada para ambientes orientados a dados</h2>
+                <p class="eyebrow">Atuacao</p>
+                <h2>Como entrego valor em dados e governanca de TI</h2>
                 <div class="services-grid">
                     <article class="service-card">
-                        <h3>Arquitetura e Modernizacao</h3>
-                        <p>Desenho de arquitetura de dados e aplicacoes para escalar com seguranca e desempenho.</p>
+                        <h3>Inteligencia de Dados</h3>
+                        <p>Dashboards, modelagem analitica e indicadores para apoiar decisao em nivel tatico e executivo.</p>
                     </article>
                     <article class="service-card">
                         <h3>Integracao e Automacao</h3>
-                        <p>Integracao entre sistemas e automacao de rotinas para reduzir trabalho manual e erros.</p>
+                        <p>Fluxos com Power Automate, estruturacao de dados e integracao entre SQL Server e SharePoint.</p>
                     </article>
                     <article class="service-card">
                         <h3>Governanca e Confiabilidade</h3>
-                        <p>Padroes de qualidade, rastreabilidade e monitoramento para operacao previsivel.</p>
+                        <p>Atuacao em ITSM, processos, auditoria e qualidade para garantir operacao previsivel.</p>
                     </article>
                     <article class="service-card">
-                        <h3>Acompanhamento Estrategico</h3>
-                        <p>Consultoria recorrente com visao executiva e tecnica para orientar decisoes de tecnologia.</p>
+                        <h3>Alinhamento com Negocio</h3>
+                        <p>Traducao de necessidades de negocio em solucoes praticas com foco em impacto real.</p>
                     </article>
                 </div>
                 <div class="consulting-flow">
-                    <article><strong>1.</strong><span>Diagnostico tecnico e de negocio</span></article>
-                    <article><strong>2.</strong><span>Plano tatico com prioridades reais</span></article>
-                    <article><strong>3.</strong><span>Execucao assistida e transferencia de conhecimento</span></article>
-                    <article><strong>4.</strong><span>Monitoramento de resultados e melhoria continua</span></article>
+                    <article><strong>1.</strong><span>Mapeamento do contexto e das fontes de dados</span></article>
+                    <article><strong>2.</strong><span>Modelagem, tratamento e padronizacao da informacao</span></article>
+                    <article><strong>3.</strong><span>Entrega de visibilidade com dashboards e automacoes</span></article>
+                    <article><strong>4.</strong><span>Melhoria continua com foco em valor para o negocio</span></article>
                 </div>
             </div>
         </section>
@@ -384,45 +397,45 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         <section id="projetos" class="section alt">
             <div class="container" data-reveal>
                 <p class="eyebrow">Projetos</p>
-                <h2>Cases em Dados e Consultoria em TI</h2>
+                <h2>Entregas aderentes ao meu historico profissional</h2>
                 <div class="projects-grid">
                     <article class="project-card">
-                        <h3>BI Comercial 360</h3>
-                        <p>Painel com funil de vendas, margem e previsao para tomada de decisao semanal.</p>
+                        <h3>Dashboards de Governanca em Power BI</h3>
+                        <p>Paineis para acompanhamento de contratos, pagamentos, orcamento e indicadores de TI.</p>
                         <ul>
-                            <li>Power BI + SQL</li>
-                            <li>Reducao de 27% no tempo de reuniao</li>
+                            <li>Power BI, DAX e Power Query (M)</li>
+                            <li>Modelagem Fato x Dimensao</li>
                         </ul>
                     </article>
                     <article class="project-card">
-                        <h3>Plano Diretor de Dados e TI</h3>
-                        <p>Diagnostico tecnico com roadmap de arquitetura, governanca e indicadores executivos.</p>
+                        <h3>Pipelines ETL e Integracao de Dados</h3>
+                        <p>Integracoes entre SQL Server, SharePoint Online/On-Premises e bases corporativas.</p>
                         <ul>
-                            <li>Assessment + arquitetura alvo</li>
-                            <li>Priorizacao por impacto e esforco</li>
+                            <li>Rotinas de staging e MERGE</li>
+                            <li>Saneamento e consistencia de dados</li>
                         </ul>
                     </article>
                     <article class="project-card">
-                        <h3>Monitor de Operacao Logistica</h3>
-                        <p>Indicadores de SLA, lead time e ruptura para agir em desvios em tempo habil.</p>
+                        <h3>Automacoes com Power Platform</h3>
+                        <p>Fluxos e apps para reduzir erros manuais e estruturar entradas de dados.</p>
                         <ul>
-                            <li>ETL + modelagem dimensional</li>
-                            <li>Queda de 18% nas ocorrencias criticas</li>
+                            <li>Power Automate e Power Apps</li>
+                            <li>Padronizacao de processos internos</li>
                         </ul>
                     </article>
                     <article class="project-card">
-                        <h3>Score de Prioridade de Clientes</h3>
-                        <p>Modelo analitico para ordenar carteira comercial por potencial de conversao.</p>
+                        <h3>ITSM e Governanca Operacional</h3>
+                        <p>Evolucao de processos de incidentes, mudancas e controle de acessos em ambientes corporativos.</p>
                         <ul>
-                            <li>Python + SQL + BI</li>
-                            <li>Aumento de 14% na taxa de fechamento</li>
+                            <li>GLPI, ServiceNow e KPIs</li>
+                            <li>Auditoria e melhoria continua</li>
                         </ul>
                     </article>
                 </div>
                 <div class="project-impact">
-                    <article><strong>ROI Analitico</strong><span>Projetos orientados a retorno financeiro e velocidade de decisao.</span></article>
-                    <article><strong>Escalabilidade</strong><span>Solucoes prontas para crescer com operacao, sem refazer base tecnica.</span></article>
-                    <article><strong>Governanca</strong><span>Documentacao, padroes e rastreabilidade para continuidade interna.</span></article>
+                    <article><strong>Formacao</strong><span>MBA em Governanca e Melhores Praticas de TI (Infnet, 2018-2020).</span></article>
+                    <article><strong>Graduacao</strong><span>Bacharelado em Sistemas de Informacao (Estacio, 2013-2016).</span></article>
+                    <article><strong>Certificacoes</strong><span>CPA-10, Scrum Fundamentals Certification e ITIL V3.</span></article>
                 </div>
             </div>
         </section>
@@ -431,23 +444,25 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             <div class="container contact-grid">
                 <div data-reveal>
                     <p class="eyebrow">Contato</p>
-                    <h2>Precisa transformar dados e TI em estrategia?</h2>
+                    <h2>Vamos conversar sobre dados, BI e governanca de TI?</h2>
                     <p>
                         Preencha o formulario para conversarmos sobre seu desafio. Tambem disponivel em
-                        <a href="mailto:rodrigo.siqueira@email.com">rodrigo.siqueira@email.com</a>.
+                        <a href="mailto:rodrigosiqueira.ti@gmail.com">rodrigosiqueira.ti@gmail.com</a>
+                        e no
+                        <a href="https://www.linkedin.com/in/rodrigosiqueirati/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
                     </p>
                     <div class="contact-points">
                         <article>
                             <strong>Formato</strong>
-                            <span>Consultoria por projeto ou recorrente mensal</span>
+                            <span>Atuacao full-time, projetos e sustentacao orientada a dados</span>
                         </article>
                         <article>
                             <strong>Foco</strong>
-                            <span>Dados, BI, arquitetura e governanca de TI</span>
+                            <span>Power BI, SQL, Python, ITSM e automacao de processos</span>
                         </article>
                         <article>
                             <strong>Atendimento</strong>
-                            <span>Remoto para todo Brasil e presencial sob demanda</span>
+                            <span>Rio de Janeiro, remoto para todo Brasil</span>
                         </article>
                     </div>
                 </div>
