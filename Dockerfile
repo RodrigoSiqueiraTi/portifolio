@@ -11,6 +11,7 @@ RUN chown -R root:root /var/www/html \
     && printf '%s\n' '<LocationMatch "^/storage(?:/|$)">' '    Require all denied' '</LocationMatch>' '<Directory "/var/lib/portfolio-leads">' '    Require all denied' '</Directory>' > /etc/apache2/conf-available/portfolio-private.conf \
     && a2enconf portfolio-private \
     && a2enmod rewrite \
+    && php -l /var/www/html/includes/portfolio-mail.php \
     && php -l /var/www/html/index.php \
     && apache2ctl configtest
 
