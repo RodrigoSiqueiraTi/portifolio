@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
 
+require_once __DIR__ . "/includes/portfolio-mail.php";
+
 session_set_cookie_params([
     "httponly" => true,
     "secure" => !empty($_SERVER["HTTPS"]) && $_SERVER["HTTPS"] !== "off",
@@ -91,40 +93,14 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     }
 
     if (!$errors) {
-        $filePath = "/var/lib/portfolio-leads/leads.csv";
-        $previousUmask = umask(0077);
-        $fp = @fopen($filePath, "ab");
-        umask($previousUmask);
-
-        $saved = false;
-        if ($fp !== false) {
-            if (flock($fp, LOCK_EX)) {
-                $stat = fstat($fp);
-                if ($stat !== false) {
-                    $saved = @fputcsv($fp, [
-                        date("c"),
-                        $old["name"],
-                        $old["email"],
-                        $old["company"],
-                        preg_replace("/\s+/", " ", $old["message"]) ?? $old["message"],
-                    ], ";", '"', "") !== false && @fflush($fp);
-                    if (!$saved) {
-                        @ftruncate($fp, $stat["size"]);
-                    }
-                }
-                flock($fp, LOCK_UN);
-            }
-            fclose($fp);
-        }
-
-        if ($saved) {
+        if (sendPortfolioContact($old)) {
             $_SESSION["last_form_submit"] = $now;
             $_SESSION["csrf_token"] = bin2hex(random_bytes(32));
             $successMessage = "Mensagem enviada com sucesso. Rodrigo respondera em breve.";
             $old = ["name" => "", "email" => "", "company" => "", "message" => ""];
         } else {
-            error_log("Portfolio contact form: could not save submission");
-            $errors[] = "Nao foi possivel registrar o contato agora. Tente novamente ou use um dos links de contato abaixo.";
+            error_log("Portfolio contact form: mail service did not confirm delivery");
+            $errors[] = "Nao foi possivel enviar sua mensagem agora. Tente novamente ou use um dos links de contato abaixo.";
         }
     }
 }
