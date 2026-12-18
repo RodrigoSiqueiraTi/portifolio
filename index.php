@@ -91,35 +91,40 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     }
 
     if (!$errors) {
-        $storageDir = __DIR__ . DIRECTORY_SEPARATOR . "storage";
-        if (!is_dir($storageDir)) {
-            mkdir($storageDir, 0755, true);
-        }
+        $filePath = "/var/lib/portfolio-leads/leads.csv";
+        $previousUmask = umask(0077);
+        $fp = @fopen($filePath, "ab");
+        umask($previousUmask);
 
-        $filePath = $storageDir . DIRECTORY_SEPARATOR . "leads.csv";
-        $fp = fopen($filePath, "ab");
-
-        if ($fp === false) {
-            $errors[] = "Nao foi possivel registrar o contato agora.";
-        } else {
+        $saved = false;
+        if ($fp !== false) {
             if (flock($fp, LOCK_EX)) {
-                fputcsv($fp, [
-                    date("c"),
-                    $old["name"],
-                    $old["email"],
-                    $old["company"],
-                    preg_replace("/\\s+/", " ", $old["message"]) ?? $old["message"],
-                ], ";");
-                fflush($fp);
+                $stat = fstat($fp);
+                if ($stat !== false) {
+                    $saved = @fputcsv($fp, [
+                        date("c"),
+                        $old["name"],
+                        $old["email"],
+                        $old["company"],
+                        preg_replace("/\s+/", " ", $old["message"]) ?? $old["message"],
+                    ], ";", '"', "") !== false && @fflush($fp);
+                    if (!$saved) {
+                        @ftruncate($fp, $stat["size"]);
+                    }
+                }
                 flock($fp, LOCK_UN);
-                $_SESSION["last_form_submit"] = $now;
-                $_SESSION["csrf_token"] = bin2hex(random_bytes(32));
-                $successMessage = "Mensagem enviada com sucesso. Rodrigo respondera em breve.";
-                $old = ["name" => "", "email" => "", "company" => "", "message" => ""];
-            } else {
-                $errors[] = "Nao foi possivel finalizar o envio agora. Tente novamente.";
             }
             fclose($fp);
+        }
+
+        if ($saved) {
+            $_SESSION["last_form_submit"] = $now;
+            $_SESSION["csrf_token"] = bin2hex(random_bytes(32));
+            $successMessage = "Mensagem enviada com sucesso. Rodrigo respondera em breve.";
+            $old = ["name" => "", "email" => "", "company" => "", "message" => ""];
+        } else {
+            error_log("Portfolio contact form: could not save submission");
+            $errors[] = "Nao foi possivel registrar o contato agora. Tente novamente ou use um dos links de contato abaixo.";
         }
     }
 }
